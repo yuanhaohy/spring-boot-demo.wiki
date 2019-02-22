@@ -91,8 +91,12 @@ mvn spring-boot:run
 ```
 
 在前面的pom里面我们配置了spring-boot-maven-plugin。
+
 spring-boot-maven-plugin会将原来maven package打好的包再次打包为可执行的jar/war，同时保留mvn package生成的jar/war为.origin。
-spring-boot-maven-plugin还提供了以下几个命令：spring-boot:run，spring-boot:start，spring-boot:stop，spring-boot:build-info，spring-boot:repackage
+
+spring-boot-maven-plugin还提供了以下几个命令：spring-boot:run，spring-boot:start，spring-boot:stop，spring-boot:build-info，
+
+spring-boot:repackage
 
 ## 添加controller
 
@@ -116,8 +120,10 @@ public class HelloWorldController {
     }
 }
 ```
-运行项目
+## 运行项目
+
 输入地址：http://localhost:8080/greeting
+
 返回
 
 ```
@@ -130,13 +136,20 @@ demo地址：https://github.com/yuanhaohy/spring-boot-demo.git，切到分支mar
 
 ## 扩展阅读
 ### SpringBootApplication注解
-官方文档：https://docs.spring.io/spring-boot/docs/current/reference/html/using-boot-using-springbootapplication-annotation.html
+官方文档：[SpringBootApplication](https://docs.spring.io/spring-boot/docs/current/reference/html/using-boot-using-springbootapplication-annotation.html) 
+
 SpringBootApplication注解相当于三个注解的集合：@EnableAutoConfiguration，@ComponentScan，@Configuration
+
+三个注解分别的含义：
+
 @EnableAutoConfiguration：开启默认配置，如果要单独排除某一项自动配置@EnableAutoConfiguration(exclude = DataSourceAutoConfiguration.class)，详细介绍官方文档：[EnableAutoConfiguration](https://docs.spring.io/spring-boot/docs/current/reference/html/using-boot-auto-configuration.html)
+
 @ComonentScan:配置spring扫描的包路径
+
 @Configuration：表示一个类是配置类
 
 ### 如何打包为war包
+
 在pom添加配置 : 
 
 ```
