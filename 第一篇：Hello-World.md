@@ -1,5 +1,5 @@
 # Spring Boot 第一篇 hello world
-## 新建项目 
+## 1.1 新建项目 
 构建一个maven项目，配置pom
 
 ```
@@ -52,7 +52,7 @@
 </project>
 ```
 
-## 添加项目配置
+## 1.2 添加项目配置
 添加Application类
 
 ```
@@ -74,7 +74,7 @@ public class Application {
 }
 ```
 
-## 运行项目
+## 1.3 运行项目
 
 方式一
 
@@ -120,7 +120,7 @@ public class HelloWorldController {
     }
 }
 ```
-## 运行项目
+## 1.4 运行项目
 
 输入地址：http://localhost:8080/greeting
 
@@ -131,11 +131,11 @@ public class HelloWorldController {
   "content": "World"
 }
 ```
-## 项目地址
+## 2 项目地址
 demo地址：[demo地址](https://github.com/yuanhaohy/spring-boot-demo.git)，切到分支 mark/1.1/package2jar（git co mark/1.1/package2jar）
 
-## 扩展阅读
-### SpringBootApplication注解
+## 3 扩展阅读
+### 3.1 SpringBootApplication注解
 官方文档：[SpringBootApplication](https://docs.spring.io/spring-boot/docs/current/reference/html/using-boot-using-springbootapplication-annotation.html) 
 
 SpringBootApplication注解相当于三个注解的集合：@EnableAutoConfiguration，@ComponentScan，@Configuration
@@ -148,7 +148,7 @@ SpringBootApplication注解相当于三个注解的集合：@EnableAutoConfigura
 
 @Configuration：表示一个类是配置类
 
-### 如何打包为war包
+### 3.2 如何打包为war包
 
 在pom添加配置 : 
 
@@ -226,5 +226,8 @@ SpringBootApplication注解相当于三个注解的集合：@EnableAutoConfigura
 </project>
 
 ```
+### 3.3 推荐的项目结构
+推荐启动类（上面这个项目的Application.class）放在根目录下。@SpringBootApplication注解通常会标记在启动类上，@ComponentScan默认会扫描该类所在目录下的类。
+
 
 
