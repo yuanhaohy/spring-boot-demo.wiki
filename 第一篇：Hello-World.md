@@ -132,7 +132,7 @@ public class HelloWorldController {
 }
 ```
 ## 项目地址
-demo地址：https://github.com/yuanhaohy/spring-boot-demo.git，切到分支mark/1.1/package2jar（git co mark/1.1/package2jar）
+demo地址：[demo地址](https://github.com/yuanhaohy/spring-boot-demo.git)，切到分支 mark/1.1/package2jar（git co mark/1.1/package2jar）
 
 ## 扩展阅读
 ### SpringBootApplication注解
